@@ -5,20 +5,20 @@
 class Jasongen < Formula
   desc "jasongen openapi code generator"
   homepage "https://github.com/jasonhancock/jasongen"
-  version "0.0.60"
+  version "0.0.61"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.60/jasongen_0.0.60_darwin_amd64.tar.gz"
-      sha256 "346bcb3e80cf933bcb63480d29419f21ae507df992d90bf349efbd2cbfad2cd5"
+      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.61/jasongen_0.0.61_darwin_amd64.tar.gz"
+      sha256 "e86227943657d072dc6c5c35f8c266329dd404666ffb18230bc303725859cf94"
 
       define_method(:install) do
         bin.install "jasongen"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.60/jasongen_0.0.60_darwin_arm64.tar.gz"
-      sha256 "1dc258dfd6a4fe3a1ba7afde2fae87d5798b75967b097f8dab5cfb60d1be981b"
+      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.61/jasongen_0.0.61_darwin_arm64.tar.gz"
+      sha256 "6a3fb00b6a7c1b8d789eadef4649b438d1f66d94e98fd7c4304253c7574699d6"
 
       define_method(:install) do
         bin.install "jasongen"
@@ -28,15 +28,15 @@ class Jasongen < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.60/jasongen_0.0.60_linux_amd64.tar.gz"
-      sha256 "95b54c7ac1640131314a7c0657785ab0916189b6578e66e639495b65fbaa73aa"
+      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.61/jasongen_0.0.61_linux_amd64.tar.gz"
+      sha256 "7506460c4ba0474ac0550976ee1ba76291d652cce20ab994689ff44b6c4adbea"
       define_method(:install) do
         bin.install "jasongen"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.60/jasongen_0.0.60_linux_arm64.tar.gz"
-      sha256 "f5621a3568e7f68a3c01eba8ef0b9e87aadc5bab36f30e52178afd2ea6abfbb6"
+      url "https://github.com/jasonhancock/jasongen/releases/download/v0.0.61/jasongen_0.0.61_linux_arm64.tar.gz"
+      sha256 "e00d5926747d5902db6a8e3fba5b50c7ed0e1f541fd024b712dc6e08766aaebc"
       define_method(:install) do
         bin.install "jasongen"
       end
